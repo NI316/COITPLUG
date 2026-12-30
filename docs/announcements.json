@@ -68,6 +68,18 @@
       "linkText": "查看详情",
       "priority": "normal",
       "publishDate": "2026-10-22",
+      "expireDate": "2026-10-15",
+      "minVersion": "",
+      "maxVersion": ""
+    },
+    {
+      "id": "ann-2026-007",
+      "title": "新版本已经发布",
+      "content": "CSME v2.1.6版本已经正式发布，解决了已知的bug，请及时更新。",
+      "link": "https://cohlzhtweb.feishu.cn/wiki/N3MBwanrhiBIFIk2BzVcdRs7n8d",
+      "linkText": "查看详情",
+      "priority": "normal",
+      "publishDate": "2026-12-29",
       "expireDate": "2027-10-15",
       "minVersion": "",
       "maxVersion": ""
